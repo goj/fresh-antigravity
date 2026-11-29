@@ -1,8 +1,8 @@
 {
   "cli": {
-    "version": "1.5.19",
-    "buildId": "4821414830800896",
-    "hash": "sha256-lxpKpwf7CIbU4d9fH1C617AapJLQsfE99Op0AultrpA="
+    "version": "1.5.20",
+    "buildId": "6722198040346624",
+    "hash": "sha256-einVWf7YlkcahG4GcCPu6E5L7WBlTx3QyeAPcGcVZes="
   },
   "hub": {
     "version": "2.36.0",
