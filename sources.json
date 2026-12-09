@@ -1,13 +1,13 @@
 {
   "cli": {
-    "version": "1.5.26",
-    "buildId": "5842117080252416",
-    "hash": "sha256-2Jwba9tVaV8QgmXet8Ukzxotk6PTJdIzdrDFPDhfkLA="
+    "version": "1.5.27",
+    "buildId": "6126849739325440",
+    "hash": "sha256-cmW5sc5o/OTlsp4SvPuyxnoExnXVsfdpjtbWk+k0ItI="
   },
   "hub": {
-    "version": "2.38.0",
-    "buildId": "4725664708952064",
-    "hash": "sha256-fkq2mx5QdPr0OOxmkWvFoezjQFRH/h04FbIOve5P4Hs="
+    "version": "2.39.0",
+    "buildId": "6460267027103744",
+    "hash": "sha256-DzK2Kp/Gpy9lsz8HluDEqhrhmfemnAWB3sNsXvkphqA="
   },
   "acp": {
     "version": "1.5.2",
